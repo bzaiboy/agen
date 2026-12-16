@@ -1,0 +1,10 @@
+#!name=InsAV.WebVip
+#!desc=InsAV（https://ins.av/）网页版入口：由脚本在本地生成页面并转发接口/封面请求，解锁完整内容浏览与播放。需开启 HTTPS 解密（MITM）并信任 Surge 根证书；脚本为 ddgksf2013 的 Quantumult X 版 insav.vip.js 的 Surge 适配版。
+#!author=ddgksf2013（Surge 适配）
+#!homepage=https://ddgksf2013.top/
+
+[Script]
+InsAV.WebVip = type=http-request, pattern=^https:\/\/ins\.av\/, script-path=https://raw.githubusercontent.com/bzaiboy/agen/refs/heads/main/insav.surge.js, timeout=60
+
+[MITM]
+hostname = %APPEND% ins.av
